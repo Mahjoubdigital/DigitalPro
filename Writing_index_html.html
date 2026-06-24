@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><base href="https://d16ilfvy4mv02r.cloudfront.net/workspaces/Y5BsniB2ZbNdO7uYtiR9X8sGlyBTF1vc/0ea6f1ee-5b33-4d5d-89be-58059a0dc147/files/">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Test Marketing — Marketing Digital Profesional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ocean-dark: #0a1628;
+      --ocean-mid:  #0d2244;
+      --ocean-blue: #1a3a6b;
+      --turquoise:  #00c9b1;
+      --turquoise-light: #00e5cc;
+      --white:      #ffffff;
+      --gray-100:   #f0f4f8;
+      --gray-300:   #a0aec0;
+      --gray-500:   #4a5568;
+      --accent:     #ff6b35;
+      --radius:     12px;
+      --shadow:     0 8px 32px rgba(0,201,177,0.12);
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--ocean-dark);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 1000;
+      background: rgba(10,22,40,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,201,177,0.15);
+    }
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1rem 2rem;
+    }
+    .logo { font-weight: 800; font-size: 1.3rem; color: var(--turquoise); letter-spacing: -0.5px; }
+    .logo span { color: var(--white); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--gray-300); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--turquoise); }
+    .nav-cta {
+      background: var(--turquoise); color: var(--ocean-dark);
+      padding: 0.55rem 1.3rem; border-radius: 50px;
+      font-weight: 700; font-size: 0.85rem; text-decoration: none;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .nav-cta:hover { background: var(--turquoise-light); transform: translateY(-1px); }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      padding: 6rem 2rem 4rem;
+      background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(0,201,177,0.18) 0%, transparent 70%),
+                  radial-gradient(ellipse 60% 40% at 80% 80%, rgba(26,58,107,0.4) 0%, transparent 70%),
+                  var(--ocean-dark);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2300c9b1' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(0,201,177,0.12); border: 1px solid rgba(0,201,177,0.3);
+      color: var(--turquoise); padding: 0.4rem 1rem; border-radius: 50px;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.5px;
+      text-transform: uppercase; margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      font-weight: 900; line-height: 1.1;
+      margin-bottom: 1.5rem;
+      letter-spacing: -1px;
+    }
+    .hero h1 .highlight {
+      background: linear-gradient(135deg, var(--turquoise), var(--turquoise-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero p {
+      font-size: 1.15rem; color: var(--gray-300);
+      max-width: 600px; margin: 0 auto 2.5rem;
+      font-weight: 400;
+    }
+    .hero-cta-group { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--turquoise), #009e8f);
+      color: var(--ocean-dark); padding: 0.9rem 2.2rem;
+      border-radius: 50px; font-weight: 800; font-size: 1rem;
+      text-decoration: none; border: none; cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(0,201,177,0.4);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,201,177,0.5); }
+    .btn-secondary {
+      background: transparent; color: var(--white);
+      border: 2px solid rgba(255,255,255,0.25);
+      padding: 0.9rem 2.2rem; border-radius: 50px;
+      font-weight: 600; font-size: 1rem; text-decoration: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--turquoise); background: rgba(0,201,177,0.08); }
+    .hero-stats {
+      margin-top: 4rem;
+      display: flex; gap: 3rem; justify-content: center; flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat-value { font-size: 2rem; font-weight: 900; color: var(--turquoise); }
+    .stat-label { font-size: 0.8rem; color: var(--gray-300); font-weight: 500; }
+
+    /* ===== SECTION BASE ===== */
+    section { padding: 5rem 2rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-tag {
+      display: inline-block;
+      background: rgba(0,201,177,0.1); border: 1px solid rgba(0,201,177,0.2);
+      color: var(--turquoise); padding: 0.3rem 0.9rem;
+      border-radius: 50px; font-size: 0.75rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1rem;
+    }
+    .section-title {
+      font-size: clamp(1.8rem, 3vw, 2.8rem);
+      font-weight: 800; letter-spacing: -0.5px; margin-bottom: 1rem;
+    }
+    .section-subtitle { color: var(--gray-300); font-size: 1.05rem; max-width: 580px; }
+    .text-center { text-align: center; }
+    .text-center .section-subtitle { margin: 0 auto; }
+
+    /* ===== SERVICES ===== */
+    #servicios { background: var(--ocean-mid); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .service-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(0,201,177,0.1);
+      border-radius: var(--radius); padding: 2rem;
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0,201,177,0.4);
+      box-shadow: var(--shadow);
+    }
+    .service-icon {
+      width: 56px; height: 56px; border-radius: 14px;
+      background: linear-gradient(135deg, rgba(0,201,177,0.2), rgba(0,201,177,0.05));
+      border: 1px solid rgba(0,201,177,0.2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; margin-bottom: 1.2rem;
+    }
+    .service-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.6rem; }
+    .service-card p { color: var(--gray-300); font-size: 0.9rem; line-height: 1.6; }
+    .service-features { list-style: none; margin-top: 1rem; }
+    .service-features li {
+      color: var(--gray-300); font-size: 0.85rem;
+      padding: 0.3rem 0; display: flex; align-items: center; gap: 0.5rem;
+    }
+    .service-features li::before { content: '✓'; color: var(--turquoise); font-weight: 700; }
+
+    /* ===== RESULTS ===== */
+    #resultados { background: var(--ocean-dark); }
+    .results-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .result-card {
+      text-align: center; padding: 2rem 1.5rem;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(0,201,177,0.1);
+      border-radius: var(--radius);
+    }
+    .result-number {
+      font-size: 2.8rem; font-weight: 900;
+      background: linear-gradient(135deg, var(--turquoise), var(--turquoise-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .result-label { color: var(--gray-300); font-size: 0.9rem; margin-top: 0.3rem; }
+
+    /* ===== TESTIMONIALS ===== */
+    #testimonios { background: var(--ocean-mid); }
+    .testimonials-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .testimonial-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(0,201,177,0.1);
+      border-radius: var(--radius); padding: 2rem;
+    }
+    .stars { color: #fbbf24; font-size: 1rem; margin-bottom: 1rem; letter-spacing: 2px; }
+    .testimonial-text { color: var(--gray-300); font-size: 0.95rem; line-height: 1.7; font-style: italic; margin-bottom: 1.5rem; }
+    .testimonial-author { display: flex; align-items: center; gap: 0.8rem; }
+    .author-avatar {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--turquoise), var(--ocean-blue));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 1rem; color: var(--ocean-dark);
+    }
+    .author-name { font-weight: 700; font-size: 0.9rem; }
+    .author-role { color: var(--gray-300); font-size: 0.8rem; }
+
+    /* ===== PRICING ===== */
+    #precios { background: var(--ocean-dark); }
+    .pricing-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem; margin-top: 3rem; align-items: start;
+    }
+    .pricing-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(0,201,177,0.1);
+      border-radius: var(--radius); padding: 2rem;
+      position: relative; transition: border-color 0.3s;
+    }
+    .pricing-card.featured {
+      border-color: var(--turquoise);
+      background: rgba(0,201,177,0.07);
+    }
+    .pricing-badge {
+      position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+      background: var(--turquoise); color: var(--ocean-dark);
+      padding: 0.25rem 1rem; border-radius: 50px;
+      font-size: 0.75rem; font-weight: 800; text-transform: uppercase;
+    }
+    .plan-name { font-size: 1rem; font-weight: 700; color: var(--gray-300); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 1px; }
+    .plan-price { font-size: 2.5rem; font-weight: 900; margin-bottom: 0.3rem; }
+    .plan-price span { font-size: 1rem; font-weight: 500; color: var(--gray-300); }
+    .plan-desc { color: var(--gray-300); font-size: 0.85rem; margin-bottom: 1.5rem; }
+    .plan-features { list-style: none; margin-bottom: 2rem; }
+    .plan-features li {
+      padding: 0.45rem 0; font-size: 0.9rem; color: var(--gray-300);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      display: flex; align-items: center; gap: 0.6rem;
+    }
+    .plan-features li::before { content: '✓'; color: var(--turquoise); font-weight: 800; flex-shrink: 0; }
+    .plan-btn {
+      display: block; text-align: center;
+      padding: 0.8rem; border-radius: 50px;
+      font-weight: 700; font-size: 0.9rem; text-decoration: none;
+      transition: all 0.2s;
+    }
+    .plan-btn.outline {
+      border: 2px solid rgba(0,201,177,0.4); color: var(--turquoise);
+    }
+    .plan-btn.outline:hover { background: rgba(0,201,177,0.1); }
+    .plan-btn.solid {
+      background: linear-gradient(135deg, var(--turquoise), #009e8f);
+      color: var(--ocean-dark);
+      box-shadow: 0 4px 16px rgba(0,201,177,0.35);
+    }
+    .plan-btn.solid:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,201,177,0.45); }
+
+    /* ===== CONTACT ===== */
+    #contacto { background: var(--ocean-mid); }
+    .contact-wrap {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 4rem; align-items: start; margin-top: 3rem;
+    }
+    @media (max-width: 768px) { .contact-wrap { grid-template-columns: 1fr; gap: 2rem; } }
+    .contact-info h3 { font-size: 1.4rem; font-weight: 700; margin-bottom: 1rem; }
+    .contact-info p { color: var(--gray-300); font-size: 0.95rem; margin-bottom: 2rem; }
+    .contact-points { list-style: none; }
+    .contact-points li {
+      display: flex; align-items: center; gap: 0.8rem;
+      color: var(--gray-300); font-size: 0.9rem; margin-bottom: 1rem;
+    }
+    .contact-points .icon {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: rgba(0,201,177,0.12); display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; flex-shrink: 0;
+    }
+    .contact-form { display: flex; flex-direction: column; gap: 1rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    @media (max-width: 500px) { .form-row { grid-template-columns: 1fr; } }
+    .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+    .form-group label { font-size: 0.85rem; font-weight: 600; color: var(--gray-300); }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(0,201,177,0.2);
+      border-radius: 8px; padding: 0.75rem 1rem;
+      color: var(--white); font-family: inherit; font-size: 0.9rem;
+      transition: border-color 0.2s;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus { border-color: var(--turquoise); }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+    .form-group select option { background: var(--ocean-mid); }
+    .form-submit {
+      background: linear-gradient(135deg, var(--turquoise), #009e8f);
+      color: var(--ocean-dark); border: none; border-radius: 50px;
+      padding: 0.9rem 2rem; font-weight: 800; font-size: 1rem;
+      cursor: pointer; transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(0,201,177,0.35);
+    }
+    .form-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,201,177,0.45); }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #050e1c; border-top: 1px solid rgba(0,201,177,0.1);
+      padding: 3rem 2rem;
+    }
+    .footer-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-copy { color: var(--gray-500); font-size: 0.85rem; }
+    .footer-links { display: flex; gap: 1.5rem; }
+    .footer-links a { color: var(--gray-500); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--turquoise); }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-content { animation: fadeUp 0.8s ease both; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo">Digital<span>Pro</span></div>
+    <ul class="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#testimonios">Clientes</a></li>
+      <li><a href="#precios">Precios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="#contacto" class="nav-cta">Consulta Gratis</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <div class="hero-badge">🚀 Marketing Digital Profesional</div>
+    <h1>Aumenta tus ventas con<br/><span class="highlight">estrategias que funcionan</span></h1>
+    <p>Ayudamos a dueños de pequeñas y medianas empresas a aumentar sus conversiones y ROI con estrategias de marketing digital probadas y resultados medibles.</p>
+    <div class="hero-cta-group">
+      <a href="#contacto" class="btn-primary">📅 Solicita consulta gratuita</a>
+      <a href="#servicios" class="btn-secondary">Ver servicios →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-value">+350%</div><div class="stat-label">ROI promedio</div></div>
+      <div class="stat"><div class="stat-value">200+</div><div class="stat-label">Empresas ayudadas</div></div>
+      <div class="stat"><div class="stat-value">98%</div><div class="stat-label">Clientes satisfechos</div></div>
+      <div class="stat"><div class="stat-value">5★</div><div class="stat-label">Calificación media</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="servicios">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag">Nuestros Servicios</div>
+      <h2 class="section-title">Todo lo que necesitas para <br/>crecer en digital</h2>
+      <p class="section-subtitle">Soluciones integrales de marketing digital diseñadas para empresas de 25-50 años que buscan escalar sus ventas online.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🔍</div>
+        <h3>SEO & Posicionamiento</h3>
+        <p>Aparece en los primeros resultados de Google cuando tus clientes buscan lo que vendes.</p>
+        <ul class="service-features">
+          <li>Auditoría técnica completa</li>
+          <li>Palabras clave de alta conversión</li>
+          <li>Link building estratégico</li>
+          <li>Reportes mensuales de ranking</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📣</div>
+        <h3>Google & Meta Ads</h3>
+        <p>Campañas de publicidad pagada con targeting preciso para maximizar tu retorno de inversión.</p>
+        <ul class="service-features">
+          <li>Google Ads (Search + Display)</li>
+          <li>Facebook & Instagram Ads</li>
+          <li>Remarketing inteligente</li>
+          <li>Optimización de CPC y ROAS</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>Social Media Marketing</h3>
+        <p>Gestión profesional de redes sociales que construye comunidad y genera ventas consistentes.</p>
+        <ul class="service-features">
+          <li>Estrategia de contenido mensual</li>
+          <li>Diseño gráfico profesional</li>
+          <li>Community management</li>
+          <li>Análisis de engagement</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="resultados">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag">Resultados Reales</div>
+      <h2 class="section-title">Números que hablan<br/>por sí solos</h2>
+    </div>
+    <div class="results-grid">
+      <div class="result-card">
+        <div class="result-number">+350%</div>
+        <div class="result-label">Aumento promedio de ROI en 6 meses</div>
+      </div>
+      <div class="result-card">
+        <div class="result-number">-42%</div>
+        <div class="result-label">Reducción en costo de adquisición de clientes</div>
+      </div>
+      <div class="result-card">
+        <div class="result-number">+280%</div>
+        <div class="result-label">Incremento de tráfico orgánico</div>
+      </div>
+      <div class="result-card">
+        <div class="result-number">8x</div>
+        <div class="result-label">Retorno promedio en campañas de Ads</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonios">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag">Testimonios</div>
+      <h2 class="section-title">Lo que dicen nuestros<br/>clientes</h2>
+      <p class="section-subtitle">Más de 200 empresas ya confían en nuestra metodología para escalar sus negocios digitales.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"En solo 3 meses duplicamos nuestras ventas online. La estrategia de SEO y Ads que implementaron fue un cambio total en nuestro negocio. El ROI fue increíble."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MG</div>
+          <div>
+            <div class="author-name">Miguel García</div>
+            <div class="author-role">CEO, TechStore México</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Profesionales de primer nivel. Nuestra tienda online pasó de 50 a 400 pedidos mensuales en 5 meses. El seguimiento y la comunicación son excepcionales."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">LP</div>
+          <div>
+            <div class="author-name">Laura Pérez</div>
+            <div class="author-role">Fundadora, Moda Latina</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Llevamos 2 años trabajando juntos y cada mes superamos los objetivos. Sus campañas de Social Media nos posicionaron como referentes en nuestro sector."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">CR</div>
+          <div>
+            <div class="author-name">Carlos Rodríguez</div>
+            <div class="author-role">Director, Consultoría CR</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="precios">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag">Planes y Precios</div>
+      <h2 class="section-title">Inversión que genera<br/>resultados reales</h2>
+      <p class="section-subtitle">Sin contratos largos. Sin letra pequeña. Solo resultados medibles.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price">$499 <span>/ mes</span></div>
+        <div class="plan-desc">Ideal para negocios que comienzan su presencia digital.</div>
+        <ul class="plan-features">
+          <li>SEO básico (10 palabras clave)</li>
+          <li>1 red social gestionada</li>
+          <li>4 publicaciones / semana</li>
+          <li>Reporte mensual</li>
+          <li>Soporte por email</li>
+        </ul>
+        <a href="#contacto" class="plan-btn outline">Empezar →</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="pricing-badge">⭐ Más Popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price">$999 <span>/ mes</span></div>
+        <div class="plan-desc">Para empresas que quieren escalar agresivamente sus ventas.</div>
+        <ul class="plan-features">
+          <li>SEO avanzado (30 palabras clave)</li>
+          <li>Google Ads + Meta Ads</li>
+          <li>3 redes sociales gestionadas</li>
+          <li>Campañas de email marketing</li>
+          <li>Dashboard de analíticas en tiempo real</li>
+          <li>Soporte prioritario 24/7</li>
+        </ul>
+        <a href="#contacto" class="plan-btn solid">Solicitar consulta →</a>
+      </div>
+      <div class="pricing-card">
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-price">Custom</div>
+        <div class="plan-desc">Soluciones a medida para empresas con necesidades complejas.</div>
+        <ul class="plan-features">
+          <li>Estrategia digital 360°</li>
+          <li>Equipo dedicado exclusivo</li>
+          <li>Automatización de marketing</li>
+          <li>Funnel de ventas completo</li>
+          <li>Integración CRM</li>
+          <li>Gerente de cuenta dedicado</li>
+        </ul>
+        <a href="#contacto" class="plan-btn outline">Hablar con ventas →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contacto">
+  <div class="container">
+    <div class="section-tag">Contacto</div>
+    <h2 class="section-title">Solicita tu consulta<br/>gratuita hoy</h2>
+    <p class="section-subtitle">Sin compromiso. Analizamos tu negocio y te presentamos un plan personalizado en 48 horas.</p>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h3>¿Por qué elegirnos?</h3>
+        <p>Somos un equipo de especialistas con más de 8 años de experiencia ayudando a pequeñas y medianas empresas a crecer en el entorno digital.</p>
+        <ul class="contact-points">
+          <li><span class="icon">⚡</span><div><strong>Respuesta en 24h</strong><br/><small style="color:var(--gray-500)">Nunca te dejamos esperando</small></div></li>
+          <li><span class="icon">📊</span><div><strong>Resultados medibles</strong><br/><small style="color:var(--gray-500)">KPIs claros desde el día 1</small></div></li>
+          <li><span class="icon">🤝</span><div><strong>Sin contratos largos</strong><br/><small style="color:var(--gray-500)">Flexibilidad total para tu negocio</small></div></li>
+          <li><span class="icon">🎯</span><div><strong>Estrategia personalizada</strong><br/><small style="color:var(--gray-500)">No usamos plantillas genéricas</small></div></li>
+        </ul>
+      </div>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre *</label>
+            <input type="text" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label>Empresa</label>
+            <input type="text" placeholder="Nombre de tu empresa" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email *</label>
+            <input type="email" placeholder="tu@empresa.com" required />
+          </div>
+          <div class="form-group">
+            <label>Teléfono</label>
+            <input type="tel" placeholder="+52 55 0000 0000" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>¿Cuál es tu principal objetivo?</label>
+          <select>
+            <option value="">Selecciona una opción...</option>
+            <option>Aumentar ventas online</option>
+            <option>Mejorar posicionamiento en Google</option>
+            <option>Gestionar redes sociales</option>
+            <option>Lanzar campañas de publicidad</option>
+            <option>Estrategia digital completa</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Cuéntanos sobre tu negocio</label>
+          <textarea placeholder="Describe tu negocio, objetivos y presupuesto aproximado..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">📅 Solicitar consulta gratuita →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-copy">© 2024 DigitalPro. Todos los derechos reservados.</div>
+    <div class="footer-links">
+      <a href="#">Privacidad</a>
+      <a href="#">Términos</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = '✅ ¡Mensaje enviado! Te contactamos pronto.';
+    btn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
+    btn.disabled = true;
+  }
+
+  // Smooth reveal on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.service-card, .result-card, .testimonial-card, .pricing-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
